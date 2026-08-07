@@ -1,0 +1,14 @@
+public class WeightLossModel {
+  Public String CustormerName;
+  Public double WeightLoss;
+
+  Public WeightLossModel(String customerName,double weightLoss) {
+  this.CustomerName = customerName = "";
+  this.WeightLoss = weightLoss = 0.0;
+  }
+
+  public WeightLossModel(String customerName, double weightLoss) {
+  this.CustomerName = customerName
+  this.WeightLoss = weightLoss;
+  }
+}
